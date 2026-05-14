@@ -1,0 +1,159 @@
+/*all*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Popins", sans-serif;
+}
+
+/*body*/
+.body {
+    height: 100vh;
+    padding: 50px 5px;
+    font-family:  "Lexend", serif;
+}
+
+
+.container {
+    position: relative;
+    height: 100;
+    background-color: rgb(255, 255, 255, 0.1);
+    border-radius: 30px;
+    backdrop-filter: blur(20px);
+}
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 5%;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    z-index: 100;
+}
+
+.lgo {
+    font-size: 20px;
+    color: #323084;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 0;
+    background-color: inherit;
+    border-bottom: 0;
+    font-family: "Gloria Hallelujah", serif;
+}
+
+.navbar-asu, a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #2684ff;
+    margin-left: 9.3px;
+    font-weight:  500;
+    border-bottom: 2px solid #000000;
+    transition: all;
+    transition-duration: 300ms;
+    animation-delay: 1ms;
+    background-color:  #133762;
+    border-radius: 4px;
+}
+
+.navbar-asu a:hover,
+.navbar-asu .aktiv {
+    border-bottom: 0.5px solid #52dfff;
+    animation-delay: 0.5s;
+    border-radius: 0;
+    border-color: #4374b4;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 50px;
+    padding: 50px 10% 0;
+    color: #252d6d;
+}
+
+.home, detail, h1{
+    font-size: 30px;
+    line-height: 1.1;
+}
+
+.home, detail, h1, span {
+    color: #323084;
+}
+
+.home, detail, h2 {
+    font-size: 20px;
+}
+
+.home, detail, p {
+    margin: 10px 0 20px;
+    font-size: 10px;
+}
+
+.home, detail, download-social {
+    display: flex;
+    align-items: center;
+}
+
+.download-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: radial-gradient(circle at top left, #323084 , #2684ff );
+    border: 2px solid #4374b4;
+    border-radius: 50px;
+    box-shadow: 0 0 8px 0.2px #252d6d;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition:cubic-bezier(0.6, 0.04, 0.98, 0.335);
+}
+
+.download-btn:hover {
+    background: radial-gradient(circle at top right, #2684ff 40%, #323084);
+    color: #ffffff;
+    box-shadow: 0 0 5px 1px #4374b4;
+    text-shadow: 0 0 2px 5px #0000;
+}
+
+.home, detail, social-icons {
+    margin-left: 20px;
+}
+
+.home, detail, social-icons, a{
+    display: inline-flex;
+    padding: 8px;
+    border-radius: 50%;
+    text-decoration: none;
+    /*color*/
+    font-size: 20px;
+    margin: 0 8px;
+}
+
+.home, detail, social-icons:hover {
+    text-decoration: none;
+    background-color: inherit;
+    /*box-shadow*/
+    /*color*/
+}
+
+.social-icons {
+    margin-top: 15px;
+}
+
+.home-circle, box-home {
+    position: relative;
+    width: 28vw;
+    height: 28vw;
+    border: 2px solid #252d6d;
+    border-radius: 50%;
+    box-shadow: 0 0 4px 1px #4374b4;
+    overflow: hidden;
+    top: 10px;
+    display: block;
+    object-fit: cover;
+    width: 100%;
+}
